@@ -1,0 +1,160 @@
+{
+  "book_id": "digital-native-satirical-prose-generational-conflict",
+  "title": "THE CLOUD IS A CROCK OF SHIT",
+  "tagline": "A digital curator and his analog grandfather wrestle for the soul of a generation that sold its hands for a standing desk.",
+  "target_words": 70000,
+  "actual_words": 68562,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Tyranny of Digital Optimization",
+    "Manufactured Nostalgia as Commodity",
+    "Physical Competence vs. Virtual Curation",
+    "The Search for Authentic Work in a Performative Economy"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Leverage is in the Angle",
+      "words": 2856
+    },
+    {
+      "ch": 2,
+      "title": "The Liberation Protocol",
+      "words": 2900
+    },
+    {
+      "ch": 3,
+      "title": "This is the Pod",
+      "words": 2750
+    },
+    {
+      "ch": 4,
+      "title": "Optimistic Patina",
+      "words": 2800
+    },
+    {
+      "ch": 5,
+      "title": "Digital Folklore",
+      "words": 2950
+    },
+    {
+      "ch": 6,
+      "title": "The Retro-Branding Brainstorm",
+      "words": 2700
+    },
+    {
+      "ch": 7,
+      "title": "Synchronized Workflow Ecosystem",
+      "words": 2850
+    },
+    {
+      "ch": 8,
+      "title": "The Utilitarian Nostalgia Drop",
+      "words": 3100
+    },
+    {
+      "ch": 9,
+      "title": "Post-Aesthetic Yearning",
+      "words": 2650
+    },
+    {
+      "ch": 10,
+      "title": "The Hive Mind Decides",
+      "words": 3000
+    },
+    {
+      "ch": 11,
+      "title": "Cabinet That Looks Like a Wall",
+      "words": 2750
+    },
+    {
+      "ch": 12,
+      "title": "Regret Grey",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "The Off-Grid Weavers",
+      "words": 3200
+    },
+    {
+      "ch": 14,
+      "title": "Authenticity Adjacency",
+      "words": 2850
+    },
+    {
+      "ch": 15,
+      "title": "Performative Distress",
+      "words": 2900
+    },
+    {
+      "ch": 16,
+      "title": "The Figma Board Blooms",
+      "words": 2700
+    },
+    {
+      "ch": 17,
+      "title": "A Pain in the Asynchronous",
+      "words": 2950
+    },
+    {
+      "ch": 18,
+      "title": "Core is Mush",
+      "words": 2800
+    },
+    {
+      "ch": 19,
+      "title": "Tangible Heritage Narrative",
+      "words": 3100
+    },
+    {
+      "ch": 20,
+      "title": "The Semantic Vortex",
+      "words": 2650
+    },
+    {
+      "ch": 21,
+      "title": "Moosey For You",
+      "words": 2750
+    },
+    {
+      "ch": 22,
+      "title": "Shoes That Remember the Internet",
+      "words": 3000
+    },
+    {
+      "ch": 23,
+      "title": "The Project Stream",
+      "words": 2900
+    },
+    {
+      "ch": 24,
+      "title": "Something Real",
+      "words": 3056
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where Robert attempts to apply 'marine corps logistics' to Milo's agile project management board, creating a hybrid system that is terrifyingly efficient.",
+      "Flora sends a postcard from the weaver's commune describing a tangible skill she's learned. Write Milo's reaction and his subsequent, doomed attempt to find an 'authentic analog experience' workshop in the city.",
+      "A critical server goes down during the 'Digital Folklore' launch. Write the panic on the video call, then cut to Robert fixing the issue with a physical tool and basic logic, to the team's utter bewilderment.",
+      "Milo is forced to explain the concept of 'phygital pop-ups' and 'experiential commerce' to Robert. Write the dialogue, with Robert translating each buzzword into a simple, devastatingly accurate plain-English equivalent."
+    ],
+    "technical": [
+      "Build a 'Jargon De-Curator' tool that scans text (like meeting transcripts or marketing copy) and highlights buzzwords, suggesting simpler, more concrete alternatives from a specified lexicon (e.g., 'marine engineer', 'carpenter', 'gardener').",
+      "Create a dual-narrative website for the novel: one side displays Milo's world as a clean, minimalist, interactive Figma-like mood board; the other displays Robert's world as a purely text-based, terminal-style log of physical actions and observations. Clicking a buzzword on Milo's side reveals its translation on Robert's side."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Kurt Vonnegut",
+      "Jenny Odell",
+      "David Foster Wallace",
+      "Ursula K. Le Guin"
+    ]
+  },
+  "cover_prompt": "A young digital curator, his face illuminated by the cold glow of multiple floating holographic screens, desperately tries to assemble a perfect virtual scrapbook of \"authentic\" analog experiences, while his weathered grandfather's strong, calloused hands reach in from the periphery, firmly placing a real, dirt-smudged hand-tool on the cluttered desk, disrupting the pristine digital array. The scene is a chaotic, hybrid workspace where a sleek, minimalist standing desk and ergonomic chair are invaded by the tangible clutter of a traditional woodworking bench—wood shavings, a vintage radio, and coiled extension cords tangling with fiber-optic cables, all set against a backdrop of a fading sunset seen through a grimy window overlooking a forgotten workshop. In the detailed, narrative-rich and socially critical style of Edward Hopper meets the contemporary digital satire of Beeple, with the textured, anxious brushwork of George Condo. Dramatic book cover framing, centered on the clash of hands and holograms, using a dynamic low-angle shot that emphasizes the physical tool breaking the digital plane. Cinematic chiaroscuro lighting with a stark, symbolic contrast between the cool, sterile blue light of the screens and the warm, golden-hour amber glow from the window, highlighting the tension between digital curation and physical creation. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
